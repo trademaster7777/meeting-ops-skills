@@ -1,0 +1,21 @@
+# Local / OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# Secrets and env
+.env
+.env.*
+!.env.example
+
+# Agent / tool caches (never commit local installs)
+.claude/
+.cursor/
+.agents/
+node_modules/
+
+# Internal planning only — do not push this file
+REPO-PLAN.md
